@@ -1,6 +1,6 @@
 # Maguro group revenue analysis
 
-Excel analysis of a SET-listed Japanese restaurant group, built from public data.
+Excel analysis of a Maguro restaurant group, built from public data.
 
 ## What this project does
 - Collects and organizes revenue by brand and quarter (2020-2026), branch counts and branch opening dates.
