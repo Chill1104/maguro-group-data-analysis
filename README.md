@@ -1,4 +1,4 @@
-# maguro-group-revenue-analysis
+# Maguro group revenue analysis
 
 Excel analysis of a SET-listed Japanese restaurant group, built from public data.
 
